@@ -34,6 +34,9 @@ class Parcel:
         ValueError: tracking_id and owner must be nonempty strings
         """
         # TODO: validate inputs; initialize _tracking_id, _owner, _collected.
+        self.tracking_id = tracking_id
+        self.owner = owner
+        self.collected = []
         raise NotImplementedError('TODO: Parcel.__init__')
 
     @property
@@ -44,6 +47,7 @@ class Parcel:
         'PK-2'
         """
         # TODO
+        
         raise NotImplementedError('TODO: Parcel.tracking_id')
 
     @property
@@ -54,6 +58,7 @@ class Parcel:
         'Nok'
         """
         # TODO
+        
         raise NotImplementedError('TODO: Parcel.owner')
 
     @property
@@ -68,7 +73,8 @@ class Parcel:
         True
         """
         # TODO
-        raise NotImplementedError('TODO: Parcel.collected')
+        if self.collected == False :
+            raise NotImplementedError('TODO: Parcel.collected')
 
     def mark_collected(self) -> None:
         """Change pending to collected; reject a second collection.
@@ -96,4 +102,5 @@ class Parcel:
         'PK-2 | Nok | collected'
         """
         # TODO
+        
         raise NotImplementedError('TODO: Parcel.__str__')
